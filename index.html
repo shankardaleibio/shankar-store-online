@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1B4332" />
+  <meta name="description" content="Shankar Store Online — Everyday essentials, close to home. Fresh groceries, snacks, beverages, household and personal care items delivered to your doorstep." />
+  <title>Shankar Store Online — Everyday Essentials, Close to Home</title>
+
+  <!-- Google Fonts with fast swap & system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    <p>Fresh daily essentials &bull; Free local delivery on orders above <strong>&#8377;499</strong></p>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shankar Store Online Home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <span class="brand-name">Shankar Store Online</span>
+          <span class="brand-tagline">Everyday essentials, close to home.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#catalogue" class="nav-link">Shop</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#track-order" class="nav-link">Track Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="open-cart-btn"
+          aria-label="Open shopping cart"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-trigger-label">Cart</span>
+          <span class="cart-badge" id="cart-count-badge">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#catalogue" class="mobile-nav-link">Shop Catalogue</a>
+      <a href="#categories" class="mobile-nav-link">Categories</a>
+      <a href="#track-order" class="mobile-nav-link">Track Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">Trusted Neighbourhood Kirana &bull; Now Online</span>
+          <h1>Quality groceries &amp; daily essentials, delivered fresh.</h1>
+          <p class="hero-subtitle">
+            From farm-fresh staples and masala blends to snacks, beverages, and household care — shop Shankar Store Online right from your phone.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalogue" class="btn btn-primary">Shop Essentials</a>
+            <a href="#track-order" class="btn btn-outline">Track Your Order</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Store highlights">
+            <li><span class="dot" aria-hidden="true"></span> Fair Kirana Prices</li>
+            <li><span class="dot" aria-hidden="true"></span> Same-Day Local Dispatch</li>
+            <li><span class="dot" aria-hidden="true"></span> Live Stock Updates</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-card-badge">Today's Fresh Picks</div>
+          <div class="hero-card-items">
+            <div class="hero-mini-item">
+              <span class="mini-emoji">&#127834;</span>
+              <div>
+                <strong>Basmati Rice &amp; Atta</strong>
+                <span>Staples from &#8377;58</span>
+              </div>
+            </div>
+            <div class="hero-mini-item">
+              <span class="mini-emoji">&#9749;</span>
+              <div>
+                <strong>Assam Tea &amp; Filter Coffee</strong>
+                <span>Morning brews</span>
+              </div>
+            </div>
+            <div class="hero-mini-item">
+              <span class="mini-emoji">&#129532;</span>
+              <div>
+                <strong>Home &amp; Personal Care</strong>
+                <span>Everyday hygiene</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter & Search Section -->
+    <section class="catalogue-controls" id="categories">
+      <div class="container">
+        <div class="search-sort-bar">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search rice, atta, tea, biscuits, soap..."
+              aria-label="Search products"
+              autocomplete="off"
+            />
+            <button type="button" id="clear-search-btn" class="clear-search-btn" aria-label="Clear search" hidden>&times;</button>
+          </div>
+
+          <div class="sort-box">
+            <label for="sort-select" class="sr-only">Sort products</label>
+            <select id="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-pills" id="category-pills" role="tablist" aria-label="Product categories">
+          <button type="button" class="category-pill active" data-category="All" role="tab" aria-selected="true">All</button>
+          <button type="button" class="category-pill" data-category="Groceries" role="tab" aria-selected="false">Groceries</button>
+          <button type="button" class="category-pill" data-category="Snacks" role="tab" aria-selected="false">Snacks</button>
+          <button type="button" class="category-pill" data-category="Beverages" role="tab" aria-selected="false">Beverages</button>
+          <button type="button" class="category-pill" data-category="Household" role="tab" aria-selected="false">Household</button>
+          <button type="button" class="category-pill" data-category="Personal Care" role="tab" aria-selected="false">Personal Care</button>
+          <button type="button" class="category-pill" data-category="Others" role="tab" aria-selected="false">Others</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalogue Grid -->
+    <section class="catalogue-section" id="catalogue">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="catalogue-heading">All Essentials</h2>
+            <p class="results-count" id="results-count">Showing 0 products</p>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No matching products found</p>
+          <p class="empty-subtitle">Try another search term or switch back to all categories.</p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">Show All Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Tracking Section -->
+    <section class="track-section" id="track-order">
+      <div class="container">
+        <div class="track-card">
+          <div class="track-info">
+            <span class="section-eyebrow">Order Status</span>
+            <h2>Track Your Order</h2>
+            <p>Enter your Order ID (for example, <strong>SSO-1001</strong>) to check your current packing and delivery status.</p>
+          </div>
+          <form class="track-form" id="track-order-form">
+            <label for="track-order-input" class="sr-only">Order ID</label>
+            <input
+              type="text"
+              id="track-order-input"
+              placeholder="Enter Order ID (e.g. SSO-1001)"
+              required
+              autocomplete="off"
+            />
+            <button type="submit" class="btn btn-primary">Track</button>
+          </form>
+          <div class="track-result" id="track-result" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-text">
+            <span class="brand-name">Shankar Store Online</span>
+            <span class="brand-tagline">Everyday essentials, close to home.</span>
+          </span>
+        </div>
+        <p class="footer-desc">
+          Your trusted neighbourhood grocery store, bringing quality staples, snacks, and household essentials to your doorstep.
+        </p>
+      </div>
+
+      <div>
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="#categories" data-footer-cat="Groceries">Groceries</a></li>
+          <li><a href="#categories" data-footer-cat="Snacks">Snacks</a></li>
+          <li><a href="#categories" data-footer-cat="Beverages">Beverages</a></li>
+          <li><a href="#categories" data-footer-cat="Household">Household</a></li>
+          <li><a href="#categories" data-footer-cat="Personal Care">Personal Care</a></li>
+          <li><a href="#categories" data-footer-cat="Others">Others</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Store Info</h3>
+        <ul class="footer-links">
+          <li>Open Daily: 7:00 AM &ndash; 9:30 PM</li>
+          <li>Same-day local delivery</li>
+          <li><a href="#track-order">Track an Order</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> Shankar Store Online. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="close-product-modal" aria-label="Close product details">&times;</button>
+      <div class="modal-body" id="product-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Order Summary / Stage 1 Checkout Preview Modal -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-narrow">
+      <button type="button" class="modal-close" id="close-checkout-modal" aria-label="Close order summary">&times;</button>
+      <div class="modal-body" id="checkout-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Slide-over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="cart-drawer-header">
+      <h2 id="cart-drawer-title">Your Basket</h2>
+      <button type="button" class="modal-close" id="close-cart-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-items-container"></div>
+
+    <div class="cart-drawer-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">&#8377;0</strong>
+      </div>
+      <div class="cart-summary-row muted">
+        <span>Delivery</span>
+        <span id="cart-delivery">Free above &#8377;499</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>Estimated Total</span>
+        <strong id="cart-total">&#8377;0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="proceed-checkout-btn">
+        Review Order Summary
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+  </html>
+                         
